@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Deprecated.** This project is no longer maintained and is kept for reference only. Issues and pull requests are not monitored.
+
 # express-plates
 
   This small piece of code allow you to simply use Flatiron's Plate template engine in within Express framework.
@@ -66,4 +69,3 @@ app.get('/', function(req, res) {
     });
 });
 ```
-
